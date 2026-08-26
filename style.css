@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+}
+
+.header {
+    background: url("/img/bgimg.svg") center/cover;
+}
+
+.header nav {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-left: 383px;
+    padding-top: 26px;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    text-align: center;
+
+}
+
+.content h1 {
+    width: 765px;
+    height: 90px;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 74px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #212733;
+
+}
+
+.content p {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.content button {
+    background: none;
+    width: 280px;
+    height: 60px;
+    border-width: 1px;
+    border: 1px solid #000000;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 42px;
+}
+
+.content {
+    margin-top: 175px;
+}
+
+.content h1 {
+    margin-bottom: 20px;
+}
+
+.content button {
+    margin-top: 60px;
+}
+
+.sec_1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    text-align: right;
+    gap: 107px;
+}
+
+.text_1 {
+    width: 500px;
+    height: 391px;
+}
+
+.text_1 h2 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: right;
+    margin-bottom: 60px;
+}
+
+.text_1 p {
+    margin-top: 40px;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: right;
+    color: #494949;
+}
+
+
+
+
+.section2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 90px;
+    margin: auto;
+}
+
+.content2 {
+    width: 100%;
+    text-align: center;
+}
+
+.content2 img {
+    width: 1214px;
+    height: 764px;
+}
+
+.content2 h2 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 70px;
+}
+
+
+.section3 {
+    background: url('./img/lamo.svg') center/cover;
+    height: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content3 {
+    width: 1112px;
+}
+
+/* ----------------- */
+.content3 h2 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.sec_3 {
+    margin-top: 90px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 112px 60px;
+
+}
+
+.card_3 {
+    gap: 20px;
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+
+}
+
+.section4 {
+    background: url('./img/bgimgs.svg') center/cover;
+    height: 1080px;
+    justify-content: center;
+    grid-template-columns: ;
+}
+
